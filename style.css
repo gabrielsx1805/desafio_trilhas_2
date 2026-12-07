@@ -237,3 +237,82 @@ form h2 {
 .botao-inscricao:hover {
     background-color: #c93c1c;
 }
+
+/* RESPONSIVIDADE PARA TABLETS */
+
+@media (max-width: 850px) {
+
+    .pagina {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+    }
+
+    .lado-formulario {
+        padding: 45px 35px;
+    }
+
+    .lado-ilustracao {
+        min-height: 480px;
+        padding: 30px;
+    }
+
+    .conteudo-ilustracao {
+        max-width: 350px;
+    }
+
+    .imagem-estudante {
+        max-width: 350px;
+    }
+
+    .logo-trilhas {
+        width: 160px;
+        margin-top: 20px;
+    }
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 0;
+        background-color: white;
+    }
+
+    .pagina {
+        min-height: 100vh;
+    }
+
+    .lado-formulario {
+        padding: 35px 22px;
+    }
+
+    .cabecalho h1 {
+        font-size: 23px;
+    }
+
+    .botoes {
+        justify-content: center;
+    }
+
+    .botoes button {
+        padding: 0 17px;
+    }
+
+    .lado-ilustracao {
+        min-height: 380px;
+        padding: 20px;
+    }
+
+    .conteudo-ilustracao {
+        max-width: 290px;
+    }
+
+    .imagem-estudante {
+        max-width: 290px;
+    }
+
+    .logo-trilhas {
+        width: 140px;
+    }
+}
