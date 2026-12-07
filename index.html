@@ -19,16 +19,92 @@
         <!-- LADO ESQUERDO -->
         <section class="lado-formulario">
 
-            <div class="conteudo-formulario">
+            
+<div class="conteudo-formulario">
 
-                <h1>Formulário de inscrição</h1>
+    <header class="cabecalho">
+        <h1>Formulário de inscrição</h1>
 
-                <p>
-                    Preencha os dados abaixo para fazer sua inscrição
-                    no Programa Trilhas.
-                </p>
+        <p>
+            Preencha os dados abaixo para fazer sua inscrição
+            no Programa Trilhas.
+        </p>
+    </header>
 
-            </div>
+    <form id="formulario" novalidate>
+
+        <h2>Informações do participante</h2>
+
+        <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome"
+                placeholder="Digite seu nome completo">
+        </div>
+
+        <div class="campo">
+            <label for="nascimento">Data de nascimento</label>
+            <input type="text" id="nascimento" name="nascimento"
+                placeholder="DD/MM/AAAA" maxlength="10">
+            <span class="mensagem-erro" id="erro-nascimento"></span>
+        </div>
+
+        <div class="campo">
+            <label for="cpf">CPF</label>
+            <input type="text" id="cpf" name="cpf"
+                placeholder="000.000.000-00" maxlength="14">
+            <span class="mensagem-erro" id="erro-cpf"></span>
+        </div>
+
+        <div class="campo">
+            <label for="sexo">Sexo</label>
+            <select id="sexo" name="sexo">
+                <option value="" selected disabled>Selecione</option>
+                <option value="feminino">Feminino</option>
+                <option value="masculino">Masculino</option>
+                <option value="outro">Outro</option>
+                <option value="nao-informar">Prefiro não informar</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email"
+                placeholder="nome@email.com">
+            <span class="mensagem-erro" id="erro-email"></span>
+        </div>
+
+        <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone"
+                placeholder="(99) 99999-9999">
+            <span class="mensagem-erro" id="erro-telefone"></span>
+        </div>
+
+        <div class="termos">
+            <input type="checkbox" id="termos" name="termos">
+
+            <label for="termos">
+                Declaro que li e concordo com os
+                <a href="#">Termos e Condições</a>
+                e com a
+                <a href="#">Política de Privacidade</a>.
+            </label>
+        </div>
+
+        <div class="botoes">
+            <button type="reset" class="botao-cancelar">
+                Cancelar
+            </button>
+
+            <button type="submit" class="botao-inscricao">
+                Fazer inscrição
+            </button>
+        </div>
+
+    </form>
+
+</div>
+
 
         </section>
 
